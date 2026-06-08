@@ -3,7 +3,7 @@ import { AreaChart, Area, XAxis, YAxis, Tooltip, ResponsiveContainer, BarChart, 
 import { Clock, Activity, Target, Timer, Maximize2, History, Trophy } from 'lucide-react';
 
 // The Backend URL for our API
-const API_BASE = "http://localhost:9525/api/v1";
+const API_BASE = import.meta.env.VITE_API_BASE_URL || "http://localhost:9525/api/v1";
 
 // Global color palette for charts to ensure consistency
 const COLORS = ['#3b82f6', '#8b5cf6', '#ec4899', '#10b981', '#f59e0b'];

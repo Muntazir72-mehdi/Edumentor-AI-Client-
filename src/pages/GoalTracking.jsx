@@ -3,7 +3,7 @@ import { Target, PlusCircle, PlayCircle, PauseCircle, FileText, Clock, Flame, Sp
 import { Link } from 'react-router';
 
 // The Backend URL for our API
-const API_BASE = "http://localhost:9525/api/v1";
+const API_BASE = import.meta.env.VITE_API_BASE_URL || "http://localhost:9525/api/v1";
 
 /**
  * FEATURE 16: GOAL TRACKING & PRODUCTIVITY
